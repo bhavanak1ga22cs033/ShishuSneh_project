@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shishu-Sneh</string>
+    <string name="tagline">Your Baby's First Year Companion</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_growth">Growth</string>
+    <string name="nav_vaccines">Vaccines</string>
+    <string name="nav_feeding">Feeding</string>
+    <string name="nav_milestones">Milestones</string>
+    <string name="nav_profile">Profile</string>
+    <string name="onboarding_title">Welcome, Amma</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="mother_name">Mother's name</string>
+    <string name="baby_name">Baby's name</string>
+    <string name="baby_gender">Baby gender</string>
+    <string name="baby_dob">Baby date of birth</string>
+    <string name="birth_weight">Birth weight (kg)</string>
+    <string name="birth_height">Birth height (cm)</string>
+    <string name="empty_growth">Add your baby's first growth record.</string>
+    <string name="notification_channel_vaccines">Vaccination reminders</string>
+    <string name="notification_channel_health">Daily health reminders</string>
+</resources>

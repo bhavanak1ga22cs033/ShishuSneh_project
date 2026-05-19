@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಶಿಶು-ಸ್ನೇಹ</string>
+    <string name="tagline">ನಿಮ್ಮ ಮಗುವಿನ ಮೊದಲ ವರ್ಷದ ಸಂಗಾತಿ</string>
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_growth">ಬೆಳವಣಿಗೆ</string>
+    <string name="nav_vaccines">ಲಸಿಕೆಗಳು</string>
+    <string name="nav_feeding">ಆಹಾರ</string>
+    <string name="nav_milestones">ಮೈಲಿಗಲ್ಲುಗಳು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="onboarding_title">ಸ್ವಾಗತ, ಅಮ್ಮ</string>
+    <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</string>
+    <string name="mother_name">ತಾಯಿಯ ಹೆಸರು</string>
+    <string name="baby_name">ಮಗುವಿನ ಹೆಸರು</string>
+    <string name="baby_gender">ಮಗುವಿನ ಲಿಂಗ</string>
+    <string name="baby_dob">ಜನ್ಮ ದಿನಾಂಕ</string>
+    <string name="birth_weight">ಜನನ ತೂಕ (ಕೆಜಿ)</string>
+    <string name="birth_height">ಜನನ ಎತ್ತರ (ಸೆಂಮೀ)</string>
+    <string name="empty_growth">ಮಗುವಿನ ಮೊದಲ ಬೆಳವಣಿಗೆ ದಾಖಲೆಯನ್ನು ಸೇರಿಸಿ.</string>
+    <string name="notification_channel_vaccines">ಲಸಿಕಾ ನೆನಪುಗಳು</string>
+    <string name="notification_channel_health">ಆರೋಗ್ಯ ನೆನಪುಗಳು</string>
+</resources>

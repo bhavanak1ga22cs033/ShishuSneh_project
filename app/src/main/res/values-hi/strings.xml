@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">शिशु-स्नेह</string>
+    <string name="tagline">आपके बच्चे के पहले वर्ष का साथी</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_growth">विकास</string>
+    <string name="nav_vaccines">टीके</string>
+    <string name="nav_feeding">आहार</string>
+    <string name="nav_milestones">माइलस्टोन</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+    <string name="onboarding_title">स्वागत है, अम्मा</string>
+    <string name="save_profile">प्रोफ़ाइल सहेजें</string>
+    <string name="mother_name">माँ का नाम</string>
+    <string name="baby_name">बच्चे का नाम</string>
+    <string name="baby_gender">बच्चे का लिंग</string>
+    <string name="baby_dob">जन्म तिथि</string>
+    <string name="birth_weight">जन्म वजन (किग्रा)</string>
+    <string name="birth_height">जन्म लंबाई (सेमी)</string>
+    <string name="empty_growth">बच्चे का पहला विकास रिकॉर्ड जोड़ें।</string>
+    <string name="notification_channel_vaccines">टीकाकरण रिमाइंडर</string>
+    <string name="notification_channel_health">स्वास्थ्य रिमाइंडर</string>
+</resources>
